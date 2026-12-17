@@ -1,0 +1,48 @@
+
+{
+  "name": "EVERY WORD RED",
+  "description": "Near-black theme with bright red text throughout Discord.",
+  "authors": [
+    {
+      "name": "ChatGPT",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "CHAT_BACKGROUND": ["#020101"],
+    "BACKGROUND_PRIMARY": ["#020101"],
+    "BACKGROUND_SECONDARY": ["#080202"],
+    "BACKGROUND_SECONDARY_ALT": ["#100202"],
+    "BACKGROUND_TERTIARY": ["#160303"],
+    "BACKGROUND_FLOATING": ["#080202"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#020101"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#080202"],
+    "BACKGROUND_ACCENT": ["#350000"],
+    "BACKGROUND_MODIFIER_HOVER": ["#400000"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["#550000"],
+    "BACKGROUND_MESSAGE_HOVER": ["#200000"],
+    "TEXT_NORMAL": ["#FF0000"],
+    "TEXT_MUTED": ["#FF3333"],
+    "TEXT_LINK": ["#FF0000"],
+    "TEXT_BRAND": ["#FF0000"],
+    "HEADER_PRIMARY": ["#FF0000"],
+    "HEADER_SECONDARY": ["#FF0000"],
+    "INTERACTIVE_NORMAL": ["#FF0000"],
+    "INTERACTIVE_HOVER": ["#FF3333"],
+    "INTERACTIVE_ACTIVE": ["#FF0000"],
+    "INTERACTIVE_MUTED": ["#990000"],
+    "CHANNELS_DEFAULT": ["#FF0000"],
+    "CHANNEL_ICON": ["#FF0000"],
+    "CHANNEL_TEXT_AREA_PLACEHOLDER": ["#FF3333"],
+    "INPUT_PLACEHOLDER_TEXT": ["#FF3333"],
+    "TEXT_POSITIVE": ["#FF0000"],
+    "TEXT_WARNING": ["#FF0000"],
+    "TEXT_DANGER": ["#FF0000"],
+    "STATUS_DANGER": ["#FF0000"],
+    "STATUS_WARNING": ["#FF0000"],
+    "STATUS_POSITIVE": ["#FF0000"],
+    "SCROLLBAR_THIN_THUMB": ["#990000"],
+    "SCROLLBAR_AUTO_THUMB": ["#990000"]
+  }
+}
